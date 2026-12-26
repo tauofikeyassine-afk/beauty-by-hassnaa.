@@ -1,0 +1,1 @@
+import{M as e,N as t,P as n,p as r}from"./index-DXUKupTL.js";var i=e();function a(){let{t:e}=t();return i.jsx(r,{kicker:`404`,title:e(`notFound`),className:`min-h-svh`,children:i.jsx(n,{to:`/`,className:`btn btn-solid mt-10`,children:e(`home`)})})}export{a as default};
