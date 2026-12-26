@@ -52,7 +52,7 @@ export function Header() {
       <header className="fixed inset-x-0 top-0 z-50 border-b border-wine/10 bg-ivory/90 backdrop-blur-md">
         <div className="wrap flex h-18 items-center justify-between gap-4">
           <Link to="/" className="flex shrink-0 items-center gap-3">
-            <img src="/media/brand/logo-192.webp" alt="Beauty by Hassnaa" width="52" height="52" className="rounded-full" />
+            <img src={import.meta.env.BASE_URL + "media/brand/logo-192.webp"} alt="Beauty by Hassnaa" width="52" height="52" className="rounded-full" />
             <span className="hidden font-serif text-xl text-wine italic sm:block" dir="ltr">Beauty by Hassnaa</span>
           </Link>
           <nav className="hidden items-center gap-6 xl:flex">
@@ -98,7 +98,7 @@ export function Footer() {
         <p className="display max-w-3xl text-5xl md:text-7xl">{t('footerLine')}</p>
         <div className="mt-10"><BookButton /></div>
         <div className="mt-20 grid gap-10 border-t border-ivory/15 pt-10 md:grid-cols-[auto_1fr_auto] md:items-start">
-          <img src="/media/brand/logo-192.webp" alt="Beauty by Hassnaa" width="96" height="96" loading="lazy" className="rounded-full" />
+          <img src={import.meta.env.BASE_URL + "media/brand/logo-192.webp"} alt="Beauty by Hassnaa" width="96" height="96" loading="lazy" className="rounded-full" />
           <nav className="grid grid-cols-2 gap-x-8 text-sm sm:grid-cols-4 md:px-8">
             {LINKS.map(([to, k]) => <Link key={to} to={to} className="py-2 opacity-75 transition hover:text-champagne hover:opacity-100">{t(k)}</Link>)}
           </nav>

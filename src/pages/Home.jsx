@@ -21,7 +21,7 @@ function Hero() {
   return (
     <section ref={ref} className="relative min-h-svh overflow-hidden bg-wine-deep text-ivory lg:grid lg:grid-cols-[1.05fr_.95fr]">
       <motion.div style={{ y }} className="absolute inset-0 lg:relative lg:order-2">
-        <video src="/media/videos/french-mani-pedi.mp4" poster="/media/videos/french-mani-pedi-poster.webp" autoPlay muted loop playsInline aria-hidden="true"
+        <video src={import.meta.env.BASE_URL + "media/videos/french-mani-pedi.mp4"} poster={import.meta.env.BASE_URL + "media/videos/french-mani-pedi-poster.webp"} autoPlay muted loop playsInline aria-hidden="true"
           ref={(v) => v && matchMedia('(prefers-reduced-motion: reduce)').matches && v.pause()} className="h-full w-full object-cover lg:absolute lg:inset-0" />
         <div className="absolute inset-0 bg-gradient-to-t from-wine-deep via-wine-deep/55 to-wine-deep/10 lg:bg-none" />
       </motion.div>

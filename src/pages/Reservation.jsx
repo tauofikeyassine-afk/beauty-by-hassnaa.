@@ -208,7 +208,7 @@ export default function Reservation() {
               {step === 4 && (
                 <div className="py-8 text-center">
                   <motion.div className="relative mx-auto h-36 w-36" initial={{ scale: 0.6, rotate: -20 }} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', delay: 0.2 }}>
-                    <img src="/media/brand/logo-192.webp" alt="" className="h-full w-full rounded-full" />
+                    <img src={import.meta.env.BASE_URL + "media/brand/logo-192.webp"} alt="" className="h-full w-full rounded-full" />
                     {Array.from({ length: 10 }, (_, i) => (
                       <motion.span key={i} className="absolute top-1/2 left-1/2 h-4 w-3 rounded-[80%_0_80%_0] bg-fuchsia/70"
                         initial={{ x: 0, y: 0, opacity: 1 }} animate={{ x: Math.cos((i * Math.PI) / 5) * 130, y: Math.sin((i * Math.PI) / 5) * 130, rotate: 220, opacity: 0 }} transition={{ duration: 1.6, delay: 0.3 }} />

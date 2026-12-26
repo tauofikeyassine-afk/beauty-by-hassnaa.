@@ -53,7 +53,7 @@ export default function Intro() {
             <Bloom size={110} delay={0.45} color="#8d1650" className="-bottom-12 -left-14" />
             <motion.div className="relative h-[min(64vw,320px)] w-[min(64vw,320px)] overflow-hidden rounded-full shadow-[0_30px_90px_#c2096f40]"
               initial={{ clipPath: 'circle(0% at 50% 50%)', scale: 0.92 }} animate={{ clipPath: 'circle(72% at 50% 50%)', scale: 1 }} transition={{ duration: 1.5, delay: 0.7, ease: [0.6, 0, 0.2, 1] }}>
-              <img src="/media/brand/logo-512.webp" alt="Beauty by Hassnaa" className="h-full w-full" />
+              <img src={import.meta.env.BASE_URL + "media/brand/logo-512.webp"} alt="Beauty by Hassnaa" className="h-full w-full" />
               <motion.span className="absolute inset-y-0 w-1/3 -skew-x-12 bg-gradient-to-r from-transparent via-champagne/60 to-transparent"
                 initial={{ left: '-50%' }} animate={{ left: '150%' }} transition={{ duration: 1.1, delay: 2.1 }} />
             </motion.div>
